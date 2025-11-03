@@ -1,0 +1,55 @@
+# ----------------------------
+# Python Playwright .gitignore
+# ----------------------------
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+*.egg
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Virtual environment (common names)
+.vscode/
+.idea/
+
+# Pytest / Test Artifacts
+.pytest_cache/
+.cache/
+.coverage
+coverage.xml
+coverage-html/
+htmlcov/
+
+# Playwright
+# Browser binaries and caches
+playwright/.cache/
+.playwright/
+
+# Test Reports / Logs
+test-results/
+reports/
+logs/
+
+# Environment Variables / Secrets
+*.env
+.env.*
+
+
+# Jupyter Notebooks
+*.ipynb_checkpoints
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Node (if using Playwright UI mode or helpers)
+node_modules/
+package-lock.json
